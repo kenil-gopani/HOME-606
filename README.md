@@ -27,7 +27,7 @@
 
 <br />
 
-<img src="assets/living-room.jpg" alt="House 06 — First floor living room" width="100%" />
+<img src="assets/entry-balcony.jpg" alt="House 06 — Entry balcony opening into the living room" width="100%" />
 
 <br />
 
@@ -246,7 +246,7 @@ HOME-606/
 │   └── workflows/
 │       └── static.yml      # GitHub Pages deployment workflow
 ├── assets/                 # Preview renders extracted from index.html for this README
-│   ├── living-room.jpg
+│   ├── entry-balcony.jpg
 │   ├── parking.jpg
 │   ├── dining-kitchen.jpg
 │   ├── bedroom-3.jpg
