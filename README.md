@@ -1,25 +1,27 @@
 <div align="center">
 
-<h1>House 06 — Parking to Terrace</h1>
+<sub><strong>OPTION 4 &nbsp;·&nbsp; ARCHITECTURE STUDY</strong></sub>
 
-<p><strong>Self-contained WebGL 2 architectural walkthrough from ground-floor parking to the rooftop solar terrace.</strong></p>
+<h1>House 06</h1>
+
+<p><strong>Interactive 3D architectural model, CAD floor plan overlay, structural frame study, and eye-level walkthrough — packaged in a single self-contained HTML file.</strong></p>
 
 <p>
   <a href="https://kenil-gopani.github.io/HOME-606/">
-    <img src="https://img.shields.io/badge/Live_Tour-Open_3D_Model-f0ca94?style=for-the-badge&logo=googlechrome&logoColor=29221c&labelColor=29221c" alt="Live Tour" />
+    <img src="https://img.shields.io/badge/Open_Live_Model-House_06-965031?style=for-the-badge&logo=googlechrome&logoColor=faf9f6&labelColor=1d342f" alt="Open Live Model" />
   </a>
-  <img src="https://img.shields.io/badge/WebGL_2-GLSL_ES_3.00-29221c?style=for-the-badge&logo=webgl&logoColor=f0ca94" alt="WebGL 2" />
-  <img src="https://img.shields.io/badge/Dependencies-Zero-29221c?style=for-the-badge&logo=html5&logoColor=f0ca94" alt="Zero Dependencies" />
-  <img src="https://img.shields.io/badge/Triangles-980.6K-29221c?style=for-the-badge&logo=threedotjs&logoColor=f0ca94" alt="980.6K Triangles" />
+  <img src="https://img.shields.io/badge/Three.js-r171-224a40?style=for-the-badge&logo=threedotjs&logoColor=faf9f6" alt="Three.js r171" />
+  <img src="https://img.shields.io/badge/glTF_2.0-171.1K_Tris-1d342f?style=for-the-badge&logo=webgl&logoColor=faf9f6" alt="glTF 2.0" />
+  <img src="https://img.shields.io/badge/Single_File-21.52_MB-224a40?style=for-the-badge&logo=html5&logoColor=faf9f6" alt="Single HTML File" />
   <a href="https://github.com/kenil-gopani/HOME-606/actions/workflows/static.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/kenil-gopani/HOME-606/static.yml?style=for-the-badge&label=Pages&color=f0ca94&labelColor=29221c" alt="GitHub Pages Status" />
+    <img src="https://img.shields.io/github/actions/workflow/status/kenil-gopani/HOME-606/static.yml?style=for-the-badge&label=Pages&color=965031&labelColor=1d342f" alt="GitHub Pages" />
   </a>
 </p>
 
 <p>
-  <a href="#preview">Preview</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#floor-by-floor-guide">Floor Guide</a> ·
+  <a href="#interactive-views">Interactive Views</a> ·
+  <a href="#eye-level-walkthrough">Walkthrough</a> ·
+  <a href="#floor-guide--dimensions">Floor Guide</a> ·
   <a href="#controls">Controls</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#run-locally">Run Locally</a>
@@ -27,17 +29,17 @@
 
 <br />
 
-<img src="assets/entry-balcony.jpg" alt="House 06 — Entry balcony opening into the living room" width="100%" />
+<img src="assets/hero-overview.jpg" alt="House 06 Option 4 — Interactive 3D viewer and editorial interface" width="100%" />
 
 <br />
 
 <table>
   <tr>
-    <td align="center"><strong>5 Levels</strong><br /><sub>Ground to upper terrace</sub></td>
-    <td align="center"><strong>28 Stops</strong><br /><sub>6 bedrooms · 5 baths · balconies</sub></td>
-    <td align="center"><strong>980,594 Triangles</strong><br /><sub>2,941,782 quantized vertices</sub></td>
-    <td align="center"><strong>4:59 Tour</strong><br /><sub>24 fps guided + free walk</sub></td>
-    <td align="center"><strong>1 File</strong><br /><sub>17.10 MB · no CDN required</sub></td>
+    <td align="center"><strong>4 Floors + Roof</strong><br /><sub>Ground to solar terrace</sub></td>
+    <td align="center"><strong>30 Named Rooms</strong><br /><sub>Measured from Option 4 plans</sub></td>
+    <td align="center"><strong>36 Tour Stops</strong><br /><sub>Auto-walk + free roam</sub></td>
+    <td align="center"><strong>171,136 Triangles</strong><br /><sub>34 meshes · 67 materials</sub></td>
+    <td align="center"><strong>Zero External CDN</strong><br /><sub>100% embedded in <code>index.html</code></sub></td>
   </tr>
 </table>
 
@@ -47,46 +49,58 @@
 
 ## Overview
 
-**House 06** is a single-file interactive 3D architectural tour built on a custom **WebGL 2** renderer with **zero external libraries or network requests**. Everything — geometry, camera path, collision heightfield, procedural GLSL shaders, UI, and 28 fallback room renders — lives inside [`index.html`](index.html).
+**House 06 (Option 4)** turns four architectural plan sheets into a fully interactive browser experience powered by bundled **Three.js r171** and an embedded **glTF 2.0** scene. There is no build step, server backend, or external asset fetch — everything ships inside [`index.html`](index.html).
 
-Start on the ground floor in the parking bay and move seamlessly up through all five levels to the rooftop solar panels and courtyard garden view, either along the curated **4:59 guided walkthrough** or by walking freely up and down every flight of stairs.
+Inspect the full exterior, peel open any floor as a **3D cutaway**, align the live model directly over the **architect’s CAD drawings** with a live opacity slider, toggle the **structural column & beam study**, or drop into **eye-level walkthrough mode** across all 36 stops from ground-floor parking up to the solar roof.
 
 > [!NOTE]
-> Finishes, fixtures, and furniture are illustrative concepts following the four floor plans for House 06. Dimensions are approximate.
+> Room sizes come from the final Option 4 plan sheets (each storey modeled at an assumed **10′6″** / `3.20 m`). Furniture, kitchen appliances, bathroom fittings, window heights, upper framing, and roof details are illustrative. The 10 ground-to-first-floor columns reflect Sheets 01 / 02; have a structural engineer verify framing before construction.
 
 ---
 
-## Preview
+## Interactive Views
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/parking.jpg" alt="Ground floor parking bay" width="100%" />
-      <br /><sub><strong>Ground Floor</strong> · Parking &amp; entrance</sub>
+      <img src="assets/floor-cutaway.jpg" alt="First floor 3D cutaway with room list and layer toggles" width="100%" />
+      <br /><sub><strong>Floor Cutaway</strong> · Select rooms to highlight &amp; toggle layers</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/dining-kitchen.jpg" alt="First floor dining and kitchen" width="100%" />
-      <br /><sub><strong>First Floor</strong> · Dining &amp; kitchen</sub>
+      <img src="assets/plan-compare.jpg" alt="3D model aligned over the architect CAD floor plan" width="100%" />
+      <br /><sub><strong>CAD Plan Compare</strong> · Live <code>Model ↔ Plan</code> opacity slider</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/frame-study.jpg" alt="Structural frame study showing ground columns, upper beams, and lift core" width="88%" />
+  <br /><sub><strong>Structural Frame Study</strong> · 10 columns through first floor (six <code>9″ × 21″</code>, four <code>9″ × 27″</code>) in teal + illustrative upper frame &amp; lift core</sub>
+</p>
+
+---
+
+## Eye-Level Walkthrough
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/living-room.jpg" alt="First floor living room walkthrough view" width="100%" />
+      <br /><sub><strong>First Floor</strong> · Living room &amp; TV divider wall</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/dining-kitchen.jpg" alt="First floor dining area and kitchen walkthrough view" width="100%" />
+      <br /><sub><strong>First Floor</strong> · Dining area, kitchen &amp; pantry</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/bedroom-3.jpg" alt="Second floor Bedroom 3" width="100%" />
+      <img src="assets/bedroom-3.jpg" alt="Second floor Bedroom 3 walkthrough view" width="100%" />
       <br /><sub><strong>Second Floor</strong> · Bedroom 3 &amp; rear balcony</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/outdoor-lounge.jpg" alt="Terrace outdoor lounge and roof stairs" width="100%" />
-      <br /><sub><strong>Terrace</strong> · Outdoor lounge &amp; roof stairs</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/solar-panels.jpg" alt="Upper terrace solar panels" width="100%" />
-      <br /><sub><strong>Upper Terrace</strong> · Solar panel array</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/garden-view.jpg" alt="Upper terrace courtyard garden view" width="100%" />
-      <br /><sub><strong>Upper Terrace</strong> · Garden view</sub>
+      <img src="assets/open-terrace.jpg" alt="Terrace floor open terrace and spiral staircase" width="100%" />
+      <br /><sub><strong>Terrace</strong> · Open terrace &amp; spiral roof stair</sub>
     </td>
   </tr>
 </table>
@@ -95,60 +109,74 @@ Start on the ground floor in the parking bay and move seamlessly up through all 
 
 ## Features
 
-- **Dual Exploration Modes** — Watch the interpolated 4:59 guided tour (`7,177` frames at 24 fps) with timeline scrubbing and drag-to-orbit look offset (which gently re-centers on release), or switch to **Walk freely** at any spot with smooth stair climbing and subtle walking head-bob.
-- **Custom WebGL 2 Engine** — No Three.js or runtime dependencies; pure GLSL ES 3.00 shaders with dynamic DPI scaling (capped at `1.9×` DPR and `1.36M` pixels) and warm-dark glass UI matching the interior palette (`#271f18`, `#f0ca94`, `#fff9ef`).
-- **Real-Time Planar Mirror Reflections** — Dedicated half-resolution offscreen reflection pass with clip planes and `copyTexSubImage2D` across 6 mirrors.
-- **Procedural Surface Shaders** — Wood grain, slatted cladding, plank seams, veined marble, tiled floors, patterned rugs/fabrics, plaster/concrete, photovoltaic panel grids, and atmospheric distance fog (`10 m` – `51 m`).
-- **Multi-Floor Collision Navigation** — Walkable heightfield grid (`9 × 210 × 310` cells at `4 cm` resolution, `127,793` valid floor cells spanning `0.00 m` to `12.75 m`) keeps free-walk movement grounded across rooms and stair flights.
-- **Room Switcher & Automatic Fallbacks** — Floor-tabbed drawer with JPEG thumbnails jumps to any of the 28 stops. If WebGL 2 or `DecompressionStream` is unavailable, the context is lost, or JavaScript is disabled, the app falls back to the embedded **28-photo gallery** (`832×468` JPEGs).
+- **Orthographic 3D Model & Cutaways** — Switch between `House`, `Ground`, `First`, `Second`, `Terrace`, and `Roof`. Floors open in `Cutaway`, `Top view`, or `Compare` mode with crisp room-dimension sidebars.
+- **Live CAD Overlay (`Compare`)** — Aligns the real-time 3D model directly on top of the four embedded `1534 × 2197` source plan sheets (Sheets 01–04) with a smooth `Model ↔ Plan` opacity slider.
+- **Interactive Room Highlighting** — Click any room in the sidebar to switch to `Top view` and highlight its exact footprint in 3D.
+- **Structural Study (`Frame`)** — Isolates the **10 columns** through the first floor (Sheets 01 / 02) alongside the illustrative upper frame, beams, and lift core.
+- **Layer Visibility Toggles** — Independently show or hide `Furniture & car`, `Spiral stair & solar`, `Stairs`, and `Garden strip` (hiding stairs reveals the ground/first-floor common toilet; `Compare` hides spiral/solar extras to match the original sheets).
+- **Eye-Level Walkthrough (`Walk inside`)** — Enter first-person mode directly from the current floor or room, cruise through **36 curated stops** with `Play tour`, climb stairs with `↑ Walk upstairs` or `E`, and move freely with a touch joystick or `WASD`.
+- **Responsive Design & Static Fallback** — Adapts from wide desktop viewports to phones and landscape screens (with a slide-up details sheet). If WebGL is unavailable, it gracefully falls back to the embedded source plans and exterior still render.
 
 ---
 
-## Floor-by-Floor Guide
+## Floor Guide & Dimensions
 
-Bedrooms 1 and 2 share nearby common bathrooms; Bedrooms 3, 5, and 6 include en-suite bathrooms and dressing areas; Bedroom 4 opens onto the central passage.
-
-| Level | Floor | Stops | Key Spaces |
-| :---: | :--- | :---: | :--- |
-| `0` | **Ground floor** | 4 | Parking, common bathroom, Bedroom 1, entrance stairs |
-| `1` | **First floor** | 8 | Entry balcony, living room, dining & kitchen, common bathroom, Bedroom 2, wash balcony, kitchen counter, stairs |
-| `2` | **Second floor** | 8 | Bedrooms 3, 4 & 5, en-suite baths (3 & 5), front & rear balconies, stair to terrace |
-| `3` | **Terrace** | 6 | Bedroom 6 & en-suite bath, solar canopy, garden outlook, outdoor lounge, roof stairs |
-| `4` | **Upper terrace** | 2 | Solar panels, garden view |
+| Tab | Sheet | Rooms | Highlights |
+| :--- | :---: | :---: | :--- |
+| **Ground** | Sheet 02 | 7 | Front & rear parking, garden-side connection, Bedroom 1, common toilet, store, lift |
+| **First** | Sheet 01 | 8 | Living room facing TV divider, dining & kitchen, wash area, store, front balcony, Bedroom 2, lift |
+| **Second** | Sheet 03 | 9 | Bedrooms 3, 4 & 5, en-suite dressing & baths (3 & 5), front & rear balconies, central passage, lift |
+| **Terrace** | Sheet 04 | 6 | Bedroom 6 with dressing & bath, open terrace, side garden terrace, store, spiral roof stair, lift |
+| **Roof** | Exterior | — | L-shaped upper enclosure, optional solar panel array, top of spiral stair |
 
 <details>
-<summary><strong>View all 28 tour stops &amp; timestamps</strong></summary>
+<summary><strong>View all 30 room dimensions (Option 4 plans)</strong></summary>
 
-| # | Level | Stop | Tour Start | Jump Time |
-| :-: | :--- | :--- | :---: | :---: |
-| 01 | Ground floor | Parking | `0:00` | `0:00` |
-| 02 | Ground floor | Common bathroom | `0:09` | `0:11` |
-| 03 | Ground floor | Bedroom 1 | `0:18` | `0:21` |
-| 04 | Ground floor | Entrance stairs | `0:35` | `0:39` |
-| 05 | First floor | Entry balcony | `0:49` | `0:50` |
-| 06 | First floor | Living room | `0:51` | `0:55` |
-| 07 | First floor | Dining &amp; kitchen | `1:01` | `1:04` |
-| 08 | First floor | Common bathroom | `1:08` | `1:09` |
-| 09 | First floor | Bedroom 2 | `1:16` | `1:20` |
-| 10 | First floor | Wash balcony | `1:33` | `1:36` |
-| 11 | First floor | Kitchen counter | `1:38` | `1:41` |
-| 12 | First floor | Stair to second floor | `1:48` | `1:49` |
-| 13 | Second floor | Bedroom 3 | `2:01` | `2:06` |
-| 14 | Second floor | Rear balcony | `2:09` | `2:12` |
-| 15 | Second floor | Bedroom 3 bath | `2:23` | `2:25` |
-| 16 | Second floor | Bedroom 4 | `2:40` | `2:45` |
-| 17 | Second floor | Bedroom 5 | `2:57` | `3:01` |
-| 18 | Second floor | Front balcony | `3:05` | `3:08` |
-| 19 | Second floor | Bedroom 5 bath | `3:20` | `3:21` |
-| 20 | Second floor | Stair to terrace | `3:36` | `3:38` |
-| 21 | Terrace | Bedroom 6 | `3:48` | `3:53` |
-| 22 | Terrace | Bedroom 6 bath | `3:58` | `4:00` |
-| 23 | Terrace | Solar canopy | `4:14` | `4:18` |
-| 24 | Terrace | Garden outlook | `4:21` | `4:22` |
-| 25 | Terrace | Outdoor lounge | `4:27` | `4:30` |
-| 26 | Terrace | Roof stairs | `4:34` | `4:36` |
-| 27 | Upper terrace | Solar panels | `4:43` | `4:47` |
-| 28 | Upper terrace | Garden view | `4:51` | `4:57` |
+| Floor | Room | Size |
+| :--- | :--- | :--- |
+| **Ground** | Bedroom 1 | `10′ × 11′` |
+| **Ground** | Front parking | `16′10½″ × 24′5½″` |
+| **Ground** | Rear parking | `15′6″ × 12′1½″` |
+| **Ground** | Store | `3′6″ × 3′7½″` |
+| **Ground** | Common toilet | `6′4½″ × 3′6″` |
+| **Ground** | Lift | `4′3″ × 4′6″` |
+| **Ground** | Rear passage | `2′ wide` |
+| **First** | Bedroom 2 | `10′ × 11′` |
+| **First** | Living room | `17′3″ × 12′10″` |
+| **First** | Kitchen &amp; dining | `14′9″ × 16′` |
+| **First** | Store | `4′6″ × 4′` |
+| **First** | Wash area | `10′3″ × 4′` |
+| **First** | Front balcony | `18′3″ × 4′9″` |
+| **First** | Common toilet | `6′4½″ × 3′6″` |
+| **First** | Lift | `4′3″ × 4′6″` |
+| **Second** | Bedroom 3 | `14′3″ × 11′` |
+| **Second** | Dressing &amp; bath 3 | `7′6″ × 11′` |
+| **Second** | Bedroom 4 | `11′3″ × 12′6″` |
+| **Second** | Bedroom 5 | `14′3″ × 12′10″` |
+| **Second** | Dressing &amp; bath 5 | `7′6″ × 12′10″` |
+| **Second** | Front balcony | `12′8½″ × 2′6″` |
+| **Second** | Rear balcony | `10′10½″ × 2′6″` |
+| **Second** | Passage | `4′9″ × 12′6″` |
+| **Second** | Lift | `4′3″ × 4′6″` |
+| **Terrace** | Bedroom 6 | `17′3″ × 11′` |
+| **Terrace** | Dressing &amp; bath 6 | `7′6″ × 11′` |
+| **Terrace** | Open terrace | `25′1½″ × 12′5½″` |
+| **Terrace** | Side terrace | `11′2¾″ × 13′3″` |
+| **Terrace** | Store | `4′9″ × 3′` |
+| **Terrace** | Lift | `4′3″ × 4′6″` |
+
+</details>
+
+<details>
+<summary><strong>View all 36 eye-level walkthrough stops</strong></summary>
+
+| Level | Stops |
+| :--- | :--- |
+| **Ground (0–5)** | `0` Parking entrance · `1` Parking bay · `2` Rear parking · `3` Bedroom 1 · `4` Common toilet · `5` Entrance stair |
+| **First (6–15)** | `6` Front balcony · `7` Living room · `8` Dining area · `9` Kitchen · `10` Sink and prep · `11` Kitchen store · `12` Wash area · `13` Bedroom 2 · `14` Common toilet · `15` Stair and lift |
+| **Second (16–27)** | `16` Second-floor passage · `17` Bedroom 3 · `18` Bath and dressing 3 · `19` Basin 3 · `20` Shower 3 · `21` Rear balcony · `22` Bedroom 4 · `23` Bedroom 5 · `24` Bath and dressing 5 · `25` Basin 5 · `26` Shower 5 · `27` Front balcony |
+| **Terrace (28–34)** | `28` Terrace landing · `29` Bedroom 6 · `30` Bath and dressing 6 · `31` Basin 6 · `32` Shower 6 · `33` Garden-side terrace · `34` Open terrace |
+| **Roof (35)** | `35` Solar roof |
 
 </details>
 
@@ -156,85 +184,91 @@ Bedrooms 1 and 2 share nearby common bathrooms; Bedrooms 3, 5, and 6 include en-
 
 ## Controls
 
+### 3D Model & Floor Plans
+
+| Action | Control |
+| :--- | :--- |
+| **Orbit** (`House`, `Cutaway`, `Roof`) | Left-drag (single-finger drag on touch) |
+| **Pan** (`Top view`, `Compare`) | Left-drag (single-finger drag on touch) |
+| **Zoom** (`0.6×` – `4.5×`) | Scroll wheel, pinch, or `−` / `+` buttons |
+| **Compare with CAD sheet** | Select a floor → **Compare** → drag `Model ↔ Plan` slider |
+| **Highlight a room** | Click any room name in the left sidebar |
+| **Structural frame** | Click **Frame** / **House** on the bottom bar |
+| **Reset camera & slider** | Click **Reset** |
+
+### Eye-Level Walkthrough (`Walk inside`)
+
 | Action | Mouse / Touch | Keyboard |
 | :--- | :--- | :--- |
-| **Look around** | Drag anywhere on the viewport | `←` / `→` (turns in free-walk mode) |
-| **Walk freely** | Tap **Walk freely**, then drag the virtual joystick | `W` `A` `S` `D` or `↑` `↓` |
-| **Play / Pause tour** | Tap **Play tour** / **Pause** | `Space` |
-| **Switch room or floor** | Tap **Rooms** or use `‹` / `›` buttons | — |
-| **Level camera / Reset look** | Tap the crosshair button (free-walk mode) | `R` |
-| **Close dialog / Exit free walk** | Tap **Back to tour** or close button | `Esc` |
-| **Fullscreen** | Tap the fullscreen button (top right) | — |
+| **Look around** | Drag anywhere on the canvas | `←` / `→` to turn |
+| **Walk** | Drag the virtual joystick | `W` `A` `S` `D` or `↑` `↓` |
+| **Climb stairs** | Tap **↑ Walk upstairs** (or hold forward on stairs) | `E` |
+| **Guided auto-walk** | **Play tour** / **Pause** / **Resume** | — |
+| **Jump between rooms** | Room dropdown, **‹ Prev**, **Next ›**, **Face room** | — |
+| **Exit to floor plans** | **← Floor plans** | `Esc` |
 
 ---
 
 ## Architecture
 
-On load, `index.html` decodes the embedded `<script type="application/octet-stream" id="mesh">` payload using the native browser `DecompressionStream('gzip')` API, frees the DOM node immediately after parsing, uploads interleaved quantized vertices to a single static VBO, and renders each frame with bounding-sphere frustum culling plus an optional planar mirror pass.
+[`index.html`](index.html) bundles a minified **Three.js r171** runtime alongside an inline JSON pack (`<script id="pack" type="application/json">`). On startup, the base64 glTF 2.0 binary is decoded directly into an `ArrayBuffer`, parsed via `GLTFLoader`, and the raw `<script id="pack">` node is removed from the DOM to free memory.
 
 ```mermaid
 flowchart LR
-    A["index.html<br/>(embedded base64 + gzip)"] --> B["DecompressionStream<br/>('gzip')"]
-    B --> C["Vertex Buffer<br/>2,941,782 verts · 10 B/v"]
-    B --> D["Camera Spline<br/>7,177 frames · 24 fps"]
-    B --> E["Heightfield Grid<br/>9 × 210 × 310 cells"]
-    C --> F["Frustum &amp; Floor<br/>Sphere Culling (410 groups)"]
-    F --> G{"Mirror in range?<br/>(6 planar mirrors)"}
-    G -- "Yes" --> H["Offscreen Reflection Pass<br/>(half-res + clip plane)"]
-    H --> I["Main WebGL 2 Pass<br/>(procedural GLSL + fog)"]
-    G -- "No" --> I
-    D --> I
-    E --> I
-    A -. "No WebGL / No JS" .-> J["Static Gallery Fallback<br/>(28 × 832×468 JPEGs)"]
+    A["index.html<br/>(21.52 MB · 3,934 lines)"] --> B["Three.js r171<br/>(inline MIT runtime)"]
+    A --> C["#pack JSON<br/>(19.61 MB inline)"]
+    C --> D["pack.glb<br/>14.08 MB · 34 meshes · 171K tris"]
+    C --> E["pack.drawings<br/>4 × 1534×2197 PNG plans"]
+    C --> F["pack.rooms<br/>30 room bounds (G/F/S/T)"]
+    C --> G["pack.preview.A<br/>1290×1405 JPEG fallback"]
+    B --> H["Orthographic Viewer<br/>Cutaway · Top view · Frame"]
+    D --> H
+    E --> I["CAD Compare Overlay<br/>Model ↔ Plan slider"]
+    H --> I
+    F --> H
+    D --> J["Eye-Level Walkthrough<br/>36 stops · joystick · stairs"]
+    G -. "No WebGL fallback" .-> K["Static Plan &amp; Still Viewer"]
 ```
 
-### Binary Payload Breakdown
+### Embedded Payload Breakdown
 
-| Section | Format | Raw Size | Notes |
+| Asset | Format | Size | Details |
 | :--- | :--- | ---: | :--- |
-| **Vertex Buffer** | `int16 × 3` pos, `uint8 × 3` RGB, `uint8` mat/axis | `29,417,820 B` | `2,941,782` vertices (`980,594` tris); per-group scale `2048` (127 interior groups, ~0.49 mm precision) or `512` (283 context groups) |
-| **Tour Trace** | `float32 × 5` (`x, y, z, azimuth, elevation`) | `143,540 B` | `7,177` frames covering `0` – `299 s` at `24 fps` |
-| **Nav Heightfield** | `uint16` elevation (`mm + 1`) | `1,171,800 B` | `9` stacked layers × `210 × 310` grid (`4 cm` spacing; `0.00 m` – `12.75 m`) |
-| **Gzip Stream** | `<script id="mesh">` (base64-encoded) | `9,265,834 B` | `12,354,448` base64 chars → `30,733,160 B` decompressed (~3.3× ratio) |
-| **Embedded Renders** | Base64 JPEG (`832×468`) | `~3.93 MB` | 28 stops in JS (`~1.93 MB`), 28 in `<noscript>` (`~1.93 MB`), loading backdrop (`~79 KB`) |
+| **3D Scene (`pack.glb`)** | glTF 2.0 binary (base64) | `14.08 MB` raw | `34` nodes/meshes, `67` materials, `6` JPEG textures, `349,204` verts, `171,136` tris (`House 06 \| Architecture study`) |
+| **Floor Plans (`drawings`)** | 4 × PNG (`1534 × 2197`) | `~372 KB` raw | Ground (`89 KB`), First (`98 KB`), Second (`102 KB`), Terrace (`83 KB`) |
+| **Static Preview (`preview.A`)** | JPEG (`1290 × 1405`) | `~268 KB` raw | Exterior fallback render when WebGL is unavailable |
+| **Room Metadata (`rooms`)** | JSON bounds | `1.2 KB` | `30` named rooms with exact sheet coordinates and foot/inch dimensions |
+| **App + Three.js r171** | Inline HTML / CSS / JS | `~1.9 MB` | Orthographic & perspective views, structural mode, layer controller, walkthrough engine |
 
-### Procedural GLSL Materials
+### Scene Graph Layers
 
-| Material ID (`mat % 32`) | Surface Effect |
-| :---: | :--- |
-| `1`, `2`, `6` | Procedural wood grain, slatted vertical cladding (`2`), and staggered plank seams (`6`) |
-| `3`, `7`, `19` | Fine-grain plaster, stone, and ribbed/brushed surface variation (`19`) |
-| `4`, `5` | Veined marble and large-format floor tile grid (`1.19 m` seams) |
-| `9` | Soft matte ambient noise tint |
-| `11` | Solar panel cell grid |
-| `12`, `13` | Layered patterned fabric / rug / artwork shaders |
-| `15` | Multi-scale high-frequency speckle (foliage / rough surfaces) |
-| `17` | Reflective glass & planar mirrors (`texture(reflection, gl_FragCoord.xy / windowSize)`) |
+The 34 GLB nodes are grouped by floor prefix (`G_`, `F_`, `S_`, `T_`, `R_`) and functional layer:
+`Slab` · `Walls` · `Lift` · `Stairs` · `Fitout` · `Furniture` · `Finish` · `Car` · `Parapet` · `Spiral` · `Solar` · `Site` · `Greenery` · `GroundPlanting` · `Planters`
 
 ---
 
 ## Run Locally
 
-No build step, package manager, or installation required.
+No build tool, bundler, or package installation required.
 
 ```bash
 git clone https://github.com/kenil-gopani/HOME-606.git
 cd HOME-606
 ```
 
-- **Option 1 — Open directly:** Double-click `index.html` in any modern browser.
-- **Option 2 — Local HTTP server:**
+- **Direct open:** Double-click `index.html` in a WebGL-capable browser.
+- **Local server:**
 
   ```bash
   python -m http.server 8000
   ```
 
-  Then visit `http://localhost:8000`.
+  Open `http://localhost:8000`.
 
 ### Browser Compatibility
 
-- **3D Walkthrough:** Any modern browser with **WebGL 2** and **`DecompressionStream('gzip')`** (Chrome/Edge 80+, Firefox 113+, Safari 16.4+).
-- **Fallback Gallery:** Browsers without WebGL 2, `DecompressionStream`, or JavaScript automatically fall back to the 28-photo walkthrough gallery.
+- Modern desktop and mobile browsers with **WebGL** (Chrome, Edge, Firefox, Safari).
+- Without WebGL, the app automatically displays the embedded exterior render and cropped floor-plan sheets.
 
 ---
 
@@ -244,25 +278,26 @@ cd HOME-606
 HOME-606/
 ├── .github/
 │   └── workflows/
-│       └── static.yml      # GitHub Pages deployment workflow
-├── assets/                 # Preview renders extracted from index.html for this README
-│   ├── entry-balcony.jpg
-│   ├── parking.jpg
-│   ├── dining-kitchen.jpg
-│   ├── bedroom-3.jpg
-│   ├── outdoor-lounge.jpg
-│   ├── solar-panels.jpg
-│   └── garden-view.jpg
-├── index.html              # Complete standalone WebGL 2 tour + embedded mesh & gallery
-└── README.md               # Project documentation
+│       └── static.yml          # GitHub Pages deployment workflow
+├── assets/                     # Fresh Option 4 screenshots for this README
+│   ├── hero-overview.jpg       # Full interactive app overview
+│   ├── floor-cutaway.jpg       # First-floor 3D cutaway + room list
+│   ├── plan-compare.jpg        # 3D model aligned over CAD floor plan
+│   ├── frame-study.jpg         # Structural column & beam study
+│   ├── living-room.jpg         # Eye-level living room walkthrough
+│   ├── dining-kitchen.jpg      # Eye-level dining & kitchen walkthrough
+│   ├── bedroom-3.jpg           # Eye-level Bedroom 3 walkthrough
+│   └── open-terrace.jpg        # Eye-level terrace & spiral stair
+├── index.html                  # Standalone House 06 (Option 4) viewer
+└── README.md                   # Project documentation
 ```
 
 ## Deployment
 
-Pushing to `main` (or triggering the workflow manually from the **Actions** tab) runs [`.github/workflows/static.yml`](.github/workflows/static.yml), which publishes the repository root directly to **GitHub Pages**.
+Pushing to `main` (or triggering `workflow_dispatch`) runs [`.github/workflows/static.yml`](.github/workflows/static.yml), publishing the repository root directly to **GitHub Pages**.
 
 ---
 
 ## License
 
-No license file is currently included in this repository. All rights reserved by the repository owner unless stated otherwise.
+No repository-level `LICENSE` file is currently included; project files remain under the repository owner’s rights unless stated otherwise. [`index.html`](index.html) embeds **Three.js r171**, distributed under its included **MIT License** notice.
